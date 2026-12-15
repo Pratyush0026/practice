@@ -1,0 +1,6 @@
+Key Principles of a RESTful API
+HTTP
+Statelessness
+Client-Server Architecture
+Uniform Interface
+Cacheable

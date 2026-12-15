@@ -1,0 +1,3 @@
+ i just created a files using built-in fs module in node.js
+
+hello

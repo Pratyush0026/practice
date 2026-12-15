@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+h1 {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+}
+
+#scrollPosition {
+  position: fixed;
+  top: 70px;
+  left: 20px;
+  background: white;
+  padding: 10px;
+}
+
+.content {
+  height: 3000px;
+  padding-top: 150px;
+  text-align: center;
+  font-size: 30px;
+}

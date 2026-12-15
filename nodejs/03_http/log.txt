@@ -1,0 +1,4 @@
+$[function now() { [native code] }]: POST /tweet $[function now() { [native code] }]: GET /tweet 
+[function now() { [native code] }]: GET /tweet 
+[function now() { [native code] }]: GET /aboutd 
+[function now() { [native code] }]: GET /about 

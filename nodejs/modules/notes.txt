@@ -1,0 +1,20 @@
+// Modules
+
+// 1. Built in modules
+// 2. 3rd party modules - npm install
+// 3. custom (our own) modules
+
+// File System Module (fs)
+
+
+
+Named Export
+- exports.<name> = value
+const {<name>} = require ('./module_name')
+
+const value = require('./module_name')
+value.<name>
+
+default export
+there can be only one default export in one module
+default export dont have any names

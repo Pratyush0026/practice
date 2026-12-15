@@ -1,0 +1,19 @@
+Buffers
+
+What are Buffers in Node.js?
+• A Buffer is a temporary storage area for binary data.
+• Node.js does not support direct binary manipulation (like C/C++
+so Buffers help handle raw data efficiently.
+• Used mostly when dealing with file streams, network data,
+and binary protocols.
+
+
+
+Why Do We Need Buffers?
+• JavaScript Strings are UTF-16 encoded,
+making direct binary data handling inefficient.
+• Buffers store binary data outside V8's heap.
+• Useful when working with:
+• File System (fs module)
+• Networking (TCP, UDP, WebSockets)
+Streams (handling chunks of data)
